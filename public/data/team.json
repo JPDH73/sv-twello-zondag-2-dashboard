@@ -1,7 +1,7 @@
 {
   "team": "SV Twello Zondag 2",
   "season": "2026-2027",
-  "generatedAt": "2026-11-29T14:42:49.707Z",
+  "generatedAt": "2026-11-29T14:57:00.783Z",
   "sourceFile": "2026-2027_zondag2.xlsx",
   "totals": {
     "players": 24,
@@ -14512,12 +14512,12 @@
         ]
       },
       "matchAttendance": {
-        "present": 10,
+        "present": 11,
         "total": 11,
-        "percentage": 91
+        "percentage": 100
       },
       "totals": {
-        "matches": 10,
+        "matches": 11,
         "goals": 5,
         "assists": 2,
         "yellow": 0,
@@ -14529,10 +14529,10 @@
         "polo": 1,
         "kept": 3,
         "captain": 0,
-        "absent": 1,
+        "absent": 0,
         "notPlayed": 0,
         "partial": 4,
-        "full": 6
+        "full": 7
       },
       "matches": [
         {
@@ -14562,7 +14562,7 @@
               "team": "SV Twello 2"
             }
           ],
-          "status": "Afwezig",
+          "status": "Volgespeeld",
           "goals": 0,
           "assists": 0,
           "yellow": 0,
