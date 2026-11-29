@@ -1,7 +1,7 @@
 {
   "team": "SV Twello Zondag 2",
   "season": "2026-2027",
-  "generatedAt": "2026-11-29T14:57:00.783Z",
+  "generatedAt": "2026-11-29T15:00:41.172Z",
   "sourceFile": "2026-2027_zondag2.xlsx",
   "totals": {
     "players": 24,
@@ -4802,7 +4802,7 @@
         "penaltiesScored": 0,
         "penaltiesMissed": 0,
         "late": 3,
-        "flagged": 1,
+        "flagged": 2,
         "polo": 0,
         "kept": 0,
         "captain": 0,
@@ -4847,7 +4847,7 @@
           "penaltiesScored": 0,
           "penaltiesMissed": 0,
           "late": true,
-          "flagged": false,
+          "flagged": true,
           "polo": false,
           "kept": false,
           "captain": false
@@ -13900,9 +13900,9 @@
         ]
       },
       "matchAttendance": {
-        "present": 3,
+        "present": 4,
         "total": 12,
-        "percentage": 25
+        "percentage": 33
       },
       "totals": {
         "matches": 1,
@@ -13913,12 +13913,12 @@
         "penaltiesScored": 0,
         "penaltiesMissed": 0,
         "late": 0,
-        "flagged": 2,
+        "flagged": 3,
         "polo": 0,
         "kept": 0,
         "captain": 0,
-        "absent": 9,
-        "notPlayed": 2,
+        "absent": 8,
+        "notPlayed": 3,
         "partial": 1,
         "full": 0
       },
@@ -13950,7 +13950,7 @@
               "team": "SV Twello 2"
             }
           ],
-          "status": "Afwezig",
+          "status": "Niet gespeeld",
           "goals": 0,
           "assists": 0,
           "yellow": 0,
@@ -13958,7 +13958,7 @@
           "penaltiesScored": 0,
           "penaltiesMissed": 0,
           "late": false,
-          "flagged": false,
+          "flagged": true,
           "polo": false,
           "kept": false,
           "captain": false
