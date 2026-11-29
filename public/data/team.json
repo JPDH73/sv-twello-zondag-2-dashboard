@@ -1,17 +1,17 @@
 {
   "team": "SV Twello Zondag 2",
   "season": "2026-2027",
-  "generatedAt": "2026-11-19T21:45:44.839Z",
+  "generatedAt": "2026-11-29T14:42:49.707Z",
   "sourceFile": "2026-2027_zondag2.xlsx",
   "totals": {
     "players": 24,
-    "guests": 5,
+    "guests": 6,
     "staff": 6,
     "trainings": 27,
     "matchesScheduled": 28,
-    "matchesPlayed": 12,
-    "goals": 26,
-    "assists": 19
+    "matchesPlayed": 13,
+    "goals": 27,
+    "assists": 20
   },
   "matches": [
     {
@@ -409,28 +409,32 @@
       ]
     },
     {
-      "id": "M1403218689",
-      "date": "2026-11-22",
-      "time": "10:30",
-      "home": "SV Twello 2",
-      "away": "Voorwaarts T 5",
-      "result": "Afgelast · nieuwe datum onbekend",
-      "competition": "Competitie",
-      "ownGoalsFor": 0,
-      "manOfTheMatch": "",
-      "goalEvents": []
-    },
-    {
       "id": "M377994332",
       "date": "2026-11-29",
       "time": "09:30",
       "home": "SV Schalkhaar 5",
       "away": "SV Twello 2",
-      "result": "",
+      "result": "2-1",
       "competition": "Competitie",
       "ownGoalsFor": 0,
-      "manOfTheMatch": "",
-      "goalEvents": []
+      "manOfTheMatch": "Marco van Schooten",
+      "goalEvents": [
+        {
+          "minute": 15,
+          "score": "1-0",
+          "team": "SV Schalkhaar 5"
+        },
+        {
+          "minute": 35,
+          "score": "2-0",
+          "team": "SV Schalkhaar 5"
+        },
+        {
+          "minute": 60,
+          "score": "2-1",
+          "team": "SV Twello 2"
+        }
+      ]
     },
     {
       "id": "M1742797366",
@@ -450,6 +454,18 @@
       "time": "10:30",
       "home": "SV Twello 2",
       "away": "Sallandia 2",
+      "result": "",
+      "competition": "Competitie",
+      "ownGoalsFor": 0,
+      "manOfTheMatch": "",
+      "goalEvents": []
+    },
+    {
+      "id": "M1403218689",
+      "date": "2026-12-20",
+      "time": "11:30",
+      "home": "SV Twello 2",
+      "away": "Voorwaarts T 5",
       "result": "",
       "competition": "Competitie",
       "ownGoalsFor": 0,
@@ -1113,12 +1129,12 @@
         ]
       },
       "matchAttendance": {
-        "present": 6,
-        "total": 11,
-        "percentage": 55
+        "present": 7,
+        "total": 12,
+        "percentage": 58
       },
       "totals": {
-        "matches": 6,
+        "matches": 7,
         "goals": 0,
         "assists": 0,
         "yellow": 0,
@@ -1128,14 +1144,54 @@
         "late": 0,
         "flagged": 0,
         "polo": 1,
-        "kept": 6,
+        "kept": 7,
         "captain": 0,
         "absent": 5,
         "notPlayed": 0,
         "partial": 0,
-        "full": 6
+        "full": 7
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Volgespeeld",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": true,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -1683,12 +1739,12 @@
         ]
       },
       "matchAttendance": {
-        "present": 9,
-        "total": 11,
-        "percentage": 82
+        "present": 10,
+        "total": 12,
+        "percentage": 83
       },
       "totals": {
-        "matches": 9,
+        "matches": 10,
         "goals": 0,
         "assists": 0,
         "yellow": 0,
@@ -1702,10 +1758,50 @@
         "captain": 0,
         "absent": 2,
         "notPlayed": 0,
-        "partial": 9,
+        "partial": 10,
         "full": 0
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Deels gespeeld",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -2241,7 +2337,7 @@
       },
       "matchAttendance": {
         "present": 0,
-        "total": 11,
+        "total": 12,
         "percentage": 0
       },
       "totals": {
@@ -2257,12 +2353,52 @@
         "polo": 0,
         "kept": 0,
         "captain": 0,
-        "absent": 11,
+        "absent": 12,
         "notPlayed": 0,
         "partial": 0,
         "full": 0
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -2823,8 +2959,8 @@
       },
       "matchAttendance": {
         "present": 9,
-        "total": 10,
-        "percentage": 90
+        "total": 11,
+        "percentage": 82
       },
       "totals": {
         "matches": 9,
@@ -2839,12 +2975,52 @@
         "polo": 0,
         "kept": 0,
         "captain": 1,
-        "absent": 1,
+        "absent": 2,
         "notPlayed": 0,
         "partial": 7,
         "full": 2
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -3397,12 +3573,12 @@
         ]
       },
       "matchAttendance": {
-        "present": 6,
-        "total": 11,
-        "percentage": 55
+        "present": 7,
+        "total": 12,
+        "percentage": 58
       },
       "totals": {
-        "matches": 6,
+        "matches": 7,
         "goals": 2,
         "assists": 2,
         "yellow": 0,
@@ -3417,9 +3593,49 @@
         "absent": 5,
         "notPlayed": 0,
         "partial": 3,
-        "full": 3
+        "full": 4
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Volgespeeld",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -3963,8 +4179,8 @@
       },
       "matchAttendance": {
         "present": 7,
-        "total": 11,
-        "percentage": 64
+        "total": 12,
+        "percentage": 58
       },
       "totals": {
         "matches": 7,
@@ -3979,12 +4195,52 @@
         "polo": 0,
         "kept": 0,
         "captain": 0,
-        "absent": 4,
+        "absent": 5,
         "notPlayed": 0,
         "partial": 5,
         "full": 2
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -4533,29 +4789,69 @@
         ]
       },
       "matchAttendance": {
-        "present": 8,
-        "total": 11,
-        "percentage": 73
+        "present": 9,
+        "total": 12,
+        "percentage": 75
       },
       "totals": {
-        "matches": 7,
+        "matches": 8,
         "goals": 0,
         "assists": 1,
         "yellow": 0,
         "red": 0,
         "penaltiesScored": 0,
         "penaltiesMissed": 0,
-        "late": 2,
+        "late": 3,
         "flagged": 1,
         "polo": 0,
         "kept": 0,
         "captain": 0,
         "absent": 3,
         "notPlayed": 1,
-        "partial": 5,
+        "partial": 6,
         "full": 2
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Deels gespeeld",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": true,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -5101,8 +5397,8 @@
       },
       "matchAttendance": {
         "present": 2,
-        "total": 11,
-        "percentage": 18
+        "total": 12,
+        "percentage": 17
       },
       "totals": {
         "matches": 2,
@@ -5117,12 +5413,52 @@
         "polo": 0,
         "kept": 0,
         "captain": 0,
-        "absent": 9,
+        "absent": 10,
         "notPlayed": 0,
         "partial": 2,
         "full": 0
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -5677,8 +6013,8 @@
       },
       "matchAttendance": {
         "present": 8,
-        "total": 10,
-        "percentage": 80
+        "total": 11,
+        "percentage": 73
       },
       "totals": {
         "matches": 8,
@@ -5693,12 +6029,52 @@
         "polo": 1,
         "kept": 0,
         "captain": 1,
-        "absent": 2,
+        "absent": 3,
         "notPlayed": 0,
         "partial": 2,
         "full": 6
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -6254,12 +6630,12 @@
         ]
       },
       "matchAttendance": {
-        "present": 7,
-        "total": 11,
-        "percentage": 64
+        "present": 8,
+        "total": 12,
+        "percentage": 67
       },
       "totals": {
-        "matches": 7,
+        "matches": 8,
         "goals": 2,
         "assists": 0,
         "yellow": 0,
@@ -6273,10 +6649,50 @@
         "captain": 0,
         "absent": 4,
         "notPlayed": 0,
-        "partial": 4,
+        "partial": 5,
         "full": 3
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Deels gespeeld",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -6834,8 +7250,8 @@
       },
       "matchAttendance": {
         "present": 1,
-        "total": 11,
-        "percentage": 9
+        "total": 12,
+        "percentage": 8
       },
       "totals": {
         "matches": 1,
@@ -6850,12 +7266,52 @@
         "polo": 0,
         "kept": 0,
         "captain": 0,
-        "absent": 10,
+        "absent": 11,
         "notPlayed": 0,
         "partial": 1,
         "full": 0
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -7401,8 +7857,8 @@
       },
       "matchAttendance": {
         "present": 5,
-        "total": 11,
-        "percentage": 45
+        "total": 12,
+        "percentage": 42
       },
       "totals": {
         "matches": 5,
@@ -7417,12 +7873,52 @@
         "polo": 0,
         "kept": 0,
         "captain": 0,
-        "absent": 6,
+        "absent": 7,
         "notPlayed": 0,
         "partial": 5,
         "full": 0
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -7966,8 +8462,8 @@
       },
       "matchAttendance": {
         "present": 6,
-        "total": 10,
-        "percentage": 60
+        "total": 11,
+        "percentage": 55
       },
       "totals": {
         "matches": 6,
@@ -7982,12 +8478,52 @@
         "polo": 1,
         "kept": 0,
         "captain": 6,
-        "absent": 4,
+        "absent": 5,
         "notPlayed": 0,
         "partial": 3,
         "full": 3
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -8535,8 +9071,8 @@
       },
       "matchAttendance": {
         "present": 9,
-        "total": 11,
-        "percentage": 82
+        "total": 12,
+        "percentage": 75
       },
       "totals": {
         "matches": 9,
@@ -8551,12 +9087,52 @@
         "polo": 0,
         "kept": 0,
         "captain": 0,
-        "absent": 2,
+        "absent": 3,
         "notPlayed": 0,
         "partial": 7,
         "full": 2
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -9106,12 +9682,12 @@
         ]
       },
       "matchAttendance": {
-        "present": 9,
-        "total": 11,
-        "percentage": 82
+        "present": 10,
+        "total": 12,
+        "percentage": 83
       },
       "totals": {
-        "matches": 9,
+        "matches": 10,
         "goals": 3,
         "assists": 4,
         "yellow": 0,
@@ -9125,10 +9701,50 @@
         "captain": 0,
         "absent": 2,
         "notPlayed": 0,
-        "partial": 7,
+        "partial": 8,
         "full": 2
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Deels gespeeld",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -9669,8 +10285,8 @@
       },
       "matchAttendance": {
         "present": 4,
-        "total": 11,
-        "percentage": 36
+        "total": 12,
+        "percentage": 33
       },
       "totals": {
         "matches": 4,
@@ -9685,12 +10301,52 @@
         "polo": 2,
         "kept": 0,
         "captain": 0,
-        "absent": 7,
+        "absent": 8,
         "notPlayed": 0,
         "partial": 4,
         "full": 0
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -10245,13 +10901,13 @@
         ]
       },
       "matchAttendance": {
-        "present": 9,
-        "total": 10,
-        "percentage": 90
+        "present": 10,
+        "total": 11,
+        "percentage": 91
       },
       "totals": {
-        "matches": 9,
-        "goals": 3,
+        "matches": 10,
+        "goals": 4,
         "assists": 0,
         "yellow": 3,
         "red": 0,
@@ -10261,13 +10917,53 @@
         "flagged": 1,
         "polo": 1,
         "kept": 0,
-        "captain": 4,
+        "captain": 5,
         "absent": 1,
         "notPlayed": 0,
         "partial": 1,
-        "full": 8
+        "full": 9
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Volgespeeld",
+          "goals": 1,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": true
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -10817,12 +11513,12 @@
         ]
       },
       "matchAttendance": {
-        "present": 9,
-        "total": 11,
-        "percentage": 82
+        "present": 10,
+        "total": 12,
+        "percentage": 83
       },
       "totals": {
-        "matches": 9,
+        "matches": 10,
         "goals": 1,
         "assists": 0,
         "yellow": 0,
@@ -10837,9 +11533,49 @@
         "absent": 2,
         "notPlayed": 0,
         "partial": 3,
-        "full": 6
+        "full": 7
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Volgespeeld",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -11951,29 +12687,69 @@
         ]
       },
       "matchAttendance": {
-        "present": 11,
-        "total": 11,
+        "present": 12,
+        "total": 12,
         "percentage": 100
       },
       "totals": {
-        "matches": 11,
+        "matches": 12,
         "goals": 0,
         "assists": 0,
         "yellow": 0,
         "red": 0,
         "penaltiesScored": 0,
         "penaltiesMissed": 0,
-        "late": 0,
+        "late": 1,
         "flagged": 0,
         "polo": 0,
         "kept": 0,
         "captain": 0,
         "absent": 0,
         "notPlayed": 0,
-        "partial": 11,
+        "partial": 12,
         "full": 0
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Deels gespeeld",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": true,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -12517,7 +13293,7 @@
       },
       "matchAttendance": {
         "present": 0,
-        "total": 11,
+        "total": 12,
         "percentage": 0
       },
       "totals": {
@@ -12533,12 +13309,52 @@
         "polo": 0,
         "kept": 0,
         "captain": 0,
-        "absent": 11,
+        "absent": 12,
         "notPlayed": 0,
         "partial": 0,
         "full": 0
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -13085,8 +13901,8 @@
       },
       "matchAttendance": {
         "present": 3,
-        "total": 11,
-        "percentage": 27
+        "total": 12,
+        "percentage": 25
       },
       "totals": {
         "matches": 1,
@@ -13101,12 +13917,52 @@
         "polo": 0,
         "kept": 0,
         "captain": 0,
-        "absent": 8,
+        "absent": 9,
         "notPlayed": 2,
         "partial": 1,
         "full": 0
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -13657,8 +14513,8 @@
       },
       "matchAttendance": {
         "present": 10,
-        "total": 10,
-        "percentage": 100
+        "total": 11,
+        "percentage": 91
       },
       "totals": {
         "matches": 10,
@@ -13673,12 +14529,52 @@
         "polo": 1,
         "kept": 3,
         "captain": 0,
-        "absent": 0,
+        "absent": 1,
         "notPlayed": 0,
         "partial": 4,
         "full": 6
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -14229,8 +15125,8 @@
       },
       "matchAttendance": {
         "present": 6,
-        "total": 11,
-        "percentage": 55
+        "total": 12,
+        "percentage": 50
       },
       "totals": {
         "matches": 6,
@@ -14245,12 +15141,52 @@
         "polo": 0,
         "kept": 0,
         "captain": 0,
-        "absent": 5,
+        "absent": 6,
         "notPlayed": 0,
         "partial": 6,
         "full": 0
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -14788,15 +15724,15 @@
         ]
       },
       "matchAttendance": {
-        "present": 7,
-        "total": 11,
-        "percentage": 64
+        "present": 8,
+        "total": 12,
+        "percentage": 67
       },
       "totals": {
-        "matches": 7,
+        "matches": 8,
         "goals": 0,
         "assists": 1,
-        "yellow": 1,
+        "yellow": 2,
         "red": 0,
         "penaltiesScored": 0,
         "penaltiesMissed": 0,
@@ -14807,10 +15743,50 @@
         "captain": 0,
         "absent": 4,
         "notPlayed": 0,
-        "partial": 7,
+        "partial": 8,
         "full": 0
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Deels gespeeld",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 1,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -15912,14 +16888,14 @@
         ]
       },
       "matchAttendance": {
-        "present": 6,
-        "total": 7,
-        "percentage": 86
+        "present": 7,
+        "total": 8,
+        "percentage": 88
       },
       "totals": {
-        "matches": 6,
+        "matches": 7,
         "goals": 0,
-        "assists": 0,
+        "assists": 1,
         "yellow": 0,
         "red": 0,
         "penaltiesScored": 0,
@@ -15932,9 +16908,49 @@
         "absent": 1,
         "notPlayed": 0,
         "partial": 3,
-        "full": 3
+        "full": 4
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Volgespeeld",
+          "goals": 0,
+          "assists": 1,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -16329,12 +17345,12 @@
         "sessions": []
       },
       "matchAttendance": {
-        "present": 1,
-        "total": 1,
+        "present": 2,
+        "total": 2,
         "percentage": 100
       },
       "totals": {
-        "matches": 1,
+        "matches": 2,
         "goals": 0,
         "assists": 0,
         "yellow": 0,
@@ -16348,10 +17364,50 @@
         "captain": 0,
         "absent": 0,
         "notPlayed": 0,
-        "partial": 0,
+        "partial": 1,
         "full": 1
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Deels gespeeld",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -16496,6 +17552,89 @@
           "captain": false
         }
       ]
+    },
+    {
+      "id": "sp31",
+      "number": "",
+      "name": "Marco van Schooten",
+      "position": "Gastspeler",
+      "foot": "",
+      "guest": true,
+      "captain": false,
+      "invisibleManEligible": false,
+      "lateRankingEligible": true,
+      "training": {
+        "rankingEligible": false,
+        "attended": 0,
+        "total": 27,
+        "percentage": 0,
+        "sessions": []
+      },
+      "matchAttendance": {
+        "present": 1,
+        "total": 1,
+        "percentage": 100
+      },
+      "totals": {
+        "matches": 1,
+        "goals": 0,
+        "assists": 0,
+        "yellow": 0,
+        "red": 0,
+        "penaltiesScored": 0,
+        "penaltiesMissed": 0,
+        "late": 0,
+        "flagged": 0,
+        "polo": 0,
+        "kept": 0,
+        "captain": 0,
+        "absent": 0,
+        "notPlayed": 0,
+        "partial": 0,
+        "full": 1
+      },
+      "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Volgespeeld",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        }
+      ]
     }
   ],
   "staff": [
@@ -16504,11 +17643,40 @@
       "name": "Andrew Hietbrink",
       "role": "Coach",
       "totals": {
-        "present": 11,
+        "present": 12,
         "partial": 0,
         "absent": 0
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Aanwezig"
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -16911,9 +18079,38 @@
       "totals": {
         "present": 5,
         "partial": 2,
-        "absent": 4
+        "absent": 5
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig"
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -17314,11 +18511,40 @@
       "name": "Jan Berkenbosch",
       "role": "Technisch staflid",
       "totals": {
-        "present": 9,
+        "present": 10,
         "partial": 0,
         "absent": 2
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Aanwezig"
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -17721,9 +18947,38 @@
       "totals": {
         "present": 8,
         "partial": 0,
-        "absent": 3
+        "absent": 4
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig"
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -18124,11 +19379,40 @@
       "name": "Jeffrey Karrenbeld",
       "role": "Trainer / assistent-coach",
       "totals": {
-        "present": 11,
+        "present": 12,
         "partial": 0,
         "absent": 0
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Aanwezig"
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
@@ -18529,11 +19813,40 @@
       "name": "Sander Bouwmeester",
       "role": "Ondersteunend staflid",
       "totals": {
-        "present": 8,
+        "present": 9,
         "partial": 0,
         "absent": 3
       },
       "matches": [
+        {
+          "id": "M377994332",
+          "date": "2026-11-29",
+          "time": "09:30",
+          "home": "SV Schalkhaar 5",
+          "away": "SV Twello 2",
+          "result": "2-1",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Marco van Schooten",
+          "goalEvents": [
+            {
+              "minute": 15,
+              "score": "1-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 35,
+              "score": "2-0",
+              "team": "SV Schalkhaar 5"
+            },
+            {
+              "minute": 60,
+              "score": "2-1",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Aanwezig"
+        },
         {
           "id": "B2026111501",
           "date": "2026-11-15",
