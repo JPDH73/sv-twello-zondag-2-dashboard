@@ -1,7 +1,7 @@
 {
   "team": "SV Twello Zondag 2",
   "season": "2026-2027",
-  "generatedAt": "2026-11-29T15:00:41.172Z",
+  "generatedAt": "2026-12-06T19:52:03.912Z",
   "sourceFile": "2026-2027_zondag2.xlsx",
   "totals": {
     "players": 24,
@@ -9,9 +9,9 @@
     "staff": 6,
     "trainings": 27,
     "matchesScheduled": 28,
-    "matchesPlayed": 13,
-    "goals": 27,
-    "assists": 20
+    "matchesPlayed": 14,
+    "goals": 29,
+    "assists": 22
   },
   "matches": [
     {
@@ -442,11 +442,27 @@
       "time": "11:30",
       "home": "Terwolde 2",
       "away": "SV Twello 2",
-      "result": "",
+      "result": "1-2",
       "competition": "Competitie",
       "ownGoalsFor": 0,
-      "manOfTheMatch": "",
-      "goalEvents": []
+      "manOfTheMatch": "Nicky Eekhuis",
+      "goalEvents": [
+        {
+          "minute": 25,
+          "score": "0-1",
+          "team": "SV Twello 2"
+        },
+        {
+          "minute": 35,
+          "score": "1-1",
+          "team": "Terwolde 2"
+        },
+        {
+          "minute": 90,
+          "score": "1-2",
+          "team": "SV Twello 2"
+        }
+      ]
     },
     {
       "id": "M1088968169",
@@ -454,7 +470,7 @@
       "time": "10:30",
       "home": "SV Twello 2",
       "away": "Sallandia 2",
-      "result": "",
+      "result": "Afgelast · nieuwe datum onbekend",
       "competition": "Competitie",
       "ownGoalsFor": 0,
       "manOfTheMatch": "",
@@ -1129,12 +1145,12 @@
         ]
       },
       "matchAttendance": {
-        "present": 7,
-        "total": 12,
-        "percentage": 58
+        "present": 8,
+        "total": 13,
+        "percentage": 62
       },
       "totals": {
-        "matches": 7,
+        "matches": 8,
         "goals": 0,
         "assists": 0,
         "yellow": 0,
@@ -1149,9 +1165,49 @@
         "absent": 5,
         "notPlayed": 0,
         "partial": 0,
-        "full": 7
+        "full": 8
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Volgespeeld",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -1739,12 +1795,12 @@
         ]
       },
       "matchAttendance": {
-        "present": 10,
-        "total": 12,
-        "percentage": 83
+        "present": 11,
+        "total": 13,
+        "percentage": 85
       },
       "totals": {
-        "matches": 10,
+        "matches": 11,
         "goals": 0,
         "assists": 0,
         "yellow": 0,
@@ -1754,14 +1810,54 @@
         "late": 0,
         "flagged": 1,
         "polo": 1,
-        "kept": 0,
+        "kept": 1,
         "captain": 0,
         "absent": 2,
         "notPlayed": 0,
         "partial": 10,
-        "full": 0
+        "full": 1
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Volgespeeld",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": true,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -2337,7 +2433,7 @@
       },
       "matchAttendance": {
         "present": 0,
-        "total": 12,
+        "total": 13,
         "percentage": 0
       },
       "totals": {
@@ -2353,12 +2449,52 @@
         "polo": 0,
         "kept": 0,
         "captain": 0,
-        "absent": 12,
+        "absent": 13,
         "notPlayed": 0,
         "partial": 0,
         "full": 0
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -2958,12 +3094,12 @@
         ]
       },
       "matchAttendance": {
-        "present": 9,
-        "total": 11,
-        "percentage": 82
+        "present": 10,
+        "total": 12,
+        "percentage": 83
       },
       "totals": {
-        "matches": 9,
+        "matches": 10,
         "goals": 1,
         "assists": 0,
         "yellow": 1,
@@ -2971,16 +3107,56 @@
         "penaltiesScored": 0,
         "penaltiesMissed": 0,
         "late": 0,
-        "flagged": 1,
+        "flagged": 2,
         "polo": 0,
         "kept": 0,
         "captain": 1,
         "absent": 2,
         "notPlayed": 0,
-        "partial": 7,
+        "partial": 8,
         "full": 2
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Deels gespeeld",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": true,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -3574,8 +3750,8 @@
       },
       "matchAttendance": {
         "present": 7,
-        "total": 12,
-        "percentage": 58
+        "total": 13,
+        "percentage": 54
       },
       "totals": {
         "matches": 7,
@@ -3590,12 +3766,52 @@
         "polo": 0,
         "kept": 0,
         "captain": 0,
-        "absent": 5,
+        "absent": 6,
         "notPlayed": 0,
         "partial": 3,
         "full": 4
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -4178,12 +4394,12 @@
         ]
       },
       "matchAttendance": {
-        "present": 7,
-        "total": 12,
-        "percentage": 58
+        "present": 8,
+        "total": 13,
+        "percentage": 62
       },
       "totals": {
-        "matches": 7,
+        "matches": 8,
         "goals": 1,
         "assists": 1,
         "yellow": 0,
@@ -4198,9 +4414,49 @@
         "absent": 5,
         "notPlayed": 0,
         "partial": 5,
-        "full": 2
+        "full": 3
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Volgespeeld",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -4789,12 +5045,12 @@
         ]
       },
       "matchAttendance": {
-        "present": 9,
-        "total": 12,
-        "percentage": 75
+        "present": 10,
+        "total": 13,
+        "percentage": 77
       },
       "totals": {
-        "matches": 8,
+        "matches": 9,
         "goals": 0,
         "assists": 1,
         "yellow": 0,
@@ -4809,9 +5065,49 @@
         "absent": 3,
         "notPlayed": 1,
         "partial": 6,
-        "full": 2
+        "full": 3
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Volgespeeld",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -5397,8 +5693,8 @@
       },
       "matchAttendance": {
         "present": 2,
-        "total": 12,
-        "percentage": 17
+        "total": 13,
+        "percentage": 15
       },
       "totals": {
         "matches": 2,
@@ -5413,12 +5709,52 @@
         "polo": 0,
         "kept": 0,
         "captain": 0,
-        "absent": 10,
+        "absent": 11,
         "notPlayed": 0,
         "partial": 2,
         "full": 0
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -6012,12 +6348,12 @@
         ]
       },
       "matchAttendance": {
-        "present": 8,
-        "total": 11,
-        "percentage": 73
+        "present": 9,
+        "total": 12,
+        "percentage": 75
       },
       "totals": {
-        "matches": 8,
+        "matches": 9,
         "goals": 5,
         "assists": 2,
         "yellow": 0,
@@ -6032,9 +6368,49 @@
         "absent": 3,
         "notPlayed": 0,
         "partial": 2,
-        "full": 6
+        "full": 7
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Volgespeeld",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -6630,12 +7006,12 @@
         ]
       },
       "matchAttendance": {
-        "present": 8,
-        "total": 12,
-        "percentage": 67
+        "present": 9,
+        "total": 13,
+        "percentage": 69
       },
       "totals": {
-        "matches": 8,
+        "matches": 9,
         "goals": 2,
         "assists": 0,
         "yellow": 0,
@@ -6650,9 +7026,49 @@
         "absent": 4,
         "notPlayed": 0,
         "partial": 5,
-        "full": 3
+        "full": 4
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Volgespeeld",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -7250,7 +7666,7 @@
       },
       "matchAttendance": {
         "present": 1,
-        "total": 12,
+        "total": 13,
         "percentage": 8
       },
       "totals": {
@@ -7266,12 +7682,52 @@
         "polo": 0,
         "kept": 0,
         "captain": 0,
-        "absent": 11,
+        "absent": 12,
         "notPlayed": 0,
         "partial": 1,
         "full": 0
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -7856,29 +8312,69 @@
         ]
       },
       "matchAttendance": {
-        "present": 5,
-        "total": 12,
-        "percentage": 42
+        "present": 6,
+        "total": 13,
+        "percentage": 46
       },
       "totals": {
-        "matches": 5,
+        "matches": 6,
         "goals": 0,
-        "assists": 1,
+        "assists": 2,
         "yellow": 0,
         "red": 0,
         "penaltiesScored": 0,
         "penaltiesMissed": 0,
         "late": 0,
-        "flagged": 2,
+        "flagged": 3,
         "polo": 0,
         "kept": 0,
         "captain": 0,
         "absent": 7,
         "notPlayed": 0,
-        "partial": 5,
+        "partial": 6,
         "full": 0
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Deels gespeeld",
+          "goals": 0,
+          "assists": 1,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": true,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -8462,8 +8958,8 @@
       },
       "matchAttendance": {
         "present": 6,
-        "total": 11,
-        "percentage": 55
+        "total": 12,
+        "percentage": 50
       },
       "totals": {
         "matches": 6,
@@ -8478,12 +8974,52 @@
         "polo": 1,
         "kept": 0,
         "captain": 6,
-        "absent": 5,
+        "absent": 6,
         "notPlayed": 0,
         "partial": 3,
         "full": 3
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -9071,8 +9607,8 @@
       },
       "matchAttendance": {
         "present": 9,
-        "total": 12,
-        "percentage": 75
+        "total": 13,
+        "percentage": 69
       },
       "totals": {
         "matches": 9,
@@ -9087,12 +9623,52 @@
         "polo": 0,
         "kept": 0,
         "captain": 0,
-        "absent": 3,
+        "absent": 4,
         "notPlayed": 0,
         "partial": 7,
         "full": 2
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -9683,8 +10259,8 @@
       },
       "matchAttendance": {
         "present": 10,
-        "total": 12,
-        "percentage": 83
+        "total": 13,
+        "percentage": 77
       },
       "totals": {
         "matches": 10,
@@ -9699,12 +10275,52 @@
         "polo": 0,
         "kept": 0,
         "captain": 0,
-        "absent": 2,
+        "absent": 3,
         "notPlayed": 0,
         "partial": 8,
         "full": 2
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -10285,8 +10901,8 @@
       },
       "matchAttendance": {
         "present": 4,
-        "total": 12,
-        "percentage": 33
+        "total": 13,
+        "percentage": 31
       },
       "totals": {
         "matches": 4,
@@ -10301,12 +10917,52 @@
         "polo": 2,
         "kept": 0,
         "captain": 0,
-        "absent": 8,
+        "absent": 9,
         "notPlayed": 0,
         "partial": 4,
         "full": 0
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -10901,13 +11557,13 @@
         ]
       },
       "matchAttendance": {
-        "present": 10,
-        "total": 11,
-        "percentage": 91
+        "present": 11,
+        "total": 12,
+        "percentage": 92
       },
       "totals": {
-        "matches": 10,
-        "goals": 4,
+        "matches": 11,
+        "goals": 5,
         "assists": 0,
         "yellow": 3,
         "red": 0,
@@ -10917,13 +11573,53 @@
         "flagged": 1,
         "polo": 1,
         "kept": 0,
-        "captain": 5,
+        "captain": 6,
         "absent": 1,
         "notPlayed": 0,
         "partial": 1,
-        "full": 9
+        "full": 10
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Volgespeeld",
+          "goals": 1,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": true
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -11513,12 +12209,12 @@
         ]
       },
       "matchAttendance": {
-        "present": 10,
-        "total": 12,
-        "percentage": 83
+        "present": 11,
+        "total": 13,
+        "percentage": 85
       },
       "totals": {
-        "matches": 10,
+        "matches": 11,
         "goals": 1,
         "assists": 0,
         "yellow": 0,
@@ -11533,9 +12229,49 @@
         "absent": 2,
         "notPlayed": 0,
         "partial": 3,
-        "full": 7
+        "full": 8
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Volgespeeld",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -12687,13 +13423,13 @@
         ]
       },
       "matchAttendance": {
-        "present": 12,
-        "total": 12,
+        "present": 13,
+        "total": 13,
         "percentage": 100
       },
       "totals": {
-        "matches": 12,
-        "goals": 0,
+        "matches": 13,
+        "goals": 1,
         "assists": 0,
         "yellow": 0,
         "red": 0,
@@ -12706,10 +13442,50 @@
         "captain": 0,
         "absent": 0,
         "notPlayed": 0,
-        "partial": 12,
+        "partial": 13,
         "full": 0
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Deels gespeeld",
+          "goals": 1,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -13293,7 +14069,7 @@
       },
       "matchAttendance": {
         "present": 0,
-        "total": 12,
+        "total": 13,
         "percentage": 0
       },
       "totals": {
@@ -13309,12 +14085,52 @@
         "polo": 0,
         "kept": 0,
         "captain": 0,
-        "absent": 12,
+        "absent": 13,
         "notPlayed": 0,
         "partial": 0,
         "full": 0
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -13901,8 +14717,8 @@
       },
       "matchAttendance": {
         "present": 4,
-        "total": 12,
-        "percentage": 33
+        "total": 13,
+        "percentage": 31
       },
       "totals": {
         "matches": 1,
@@ -13917,12 +14733,52 @@
         "polo": 0,
         "kept": 0,
         "captain": 0,
-        "absent": 8,
+        "absent": 9,
         "notPlayed": 3,
         "partial": 1,
         "full": 0
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -14512,12 +15368,12 @@
         ]
       },
       "matchAttendance": {
-        "present": 11,
-        "total": 11,
+        "present": 12,
+        "total": 12,
         "percentage": 100
       },
       "totals": {
-        "matches": 11,
+        "matches": 12,
         "goals": 5,
         "assists": 2,
         "yellow": 0,
@@ -14532,9 +15388,49 @@
         "absent": 0,
         "notPlayed": 0,
         "partial": 4,
-        "full": 7
+        "full": 8
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Volgespeeld",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -15124,12 +16020,12 @@
         ]
       },
       "matchAttendance": {
-        "present": 6,
-        "total": 12,
-        "percentage": 50
+        "present": 7,
+        "total": 13,
+        "percentage": 54
       },
       "totals": {
-        "matches": 6,
+        "matches": 7,
         "goals": 0,
         "assists": 1,
         "yellow": 0,
@@ -15143,10 +16039,50 @@
         "captain": 0,
         "absent": 6,
         "notPlayed": 0,
-        "partial": 6,
+        "partial": 7,
         "full": 0
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Deels gespeeld",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -15724,14 +16660,14 @@
         ]
       },
       "matchAttendance": {
-        "present": 8,
-        "total": 12,
-        "percentage": 67
+        "present": 9,
+        "total": 13,
+        "percentage": 69
       },
       "totals": {
-        "matches": 8,
+        "matches": 9,
         "goals": 0,
-        "assists": 1,
+        "assists": 2,
         "yellow": 2,
         "red": 0,
         "penaltiesScored": 0,
@@ -15743,10 +16679,50 @@
         "captain": 0,
         "absent": 4,
         "notPlayed": 0,
-        "partial": 8,
+        "partial": 9,
         "full": 0
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Deels gespeeld",
+          "goals": 0,
+          "assists": 1,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -16889,8 +17865,8 @@
       },
       "matchAttendance": {
         "present": 7,
-        "total": 8,
-        "percentage": 88
+        "total": 9,
+        "percentage": 78
       },
       "totals": {
         "matches": 7,
@@ -16905,12 +17881,52 @@
         "polo": 0,
         "kept": 0,
         "captain": 0,
-        "absent": 1,
+        "absent": 2,
         "notPlayed": 0,
         "partial": 3,
         "full": 4
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig",
+          "goals": 0,
+          "assists": 0,
+          "yellow": 0,
+          "red": 0,
+          "penaltiesScored": 0,
+          "penaltiesMissed": 0,
+          "late": false,
+          "flagged": false,
+          "polo": false,
+          "kept": false,
+          "captain": false
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -17643,11 +18659,40 @@
       "name": "Andrew Hietbrink",
       "role": "Coach",
       "totals": {
-        "present": 12,
+        "present": 13,
         "partial": 0,
         "absent": 0
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Aanwezig"
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -18511,11 +19556,40 @@
       "name": "Jan Berkenbosch",
       "role": "Technisch staflid",
       "totals": {
-        "present": 10,
+        "present": 11,
         "partial": 0,
         "absent": 2
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Aanwezig"
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -19813,11 +20887,40 @@
       "name": "Sander Bouwmeester",
       "role": "Ondersteunend staflid",
       "totals": {
-        "present": 9,
+        "present": 10,
         "partial": 0,
         "absent": 3
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Aanwezig"
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
