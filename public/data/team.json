@@ -1,7 +1,7 @@
 {
   "team": "SV Twello Zondag 2",
   "season": "2026-2027",
-  "generatedAt": "2026-12-06T19:52:03.912Z",
+  "generatedAt": "2026-12-07T20:13:17.033Z",
   "sourceFile": "2026-2027_zondag2.xlsx",
   "totals": {
     "players": 24,
@@ -1160,7 +1160,7 @@
         "late": 0,
         "flagged": 0,
         "polo": 1,
-        "kept": 7,
+        "kept": 8,
         "captain": 0,
         "absent": 5,
         "notPlayed": 0,
@@ -1205,7 +1205,7 @@
           "late": false,
           "flagged": false,
           "polo": false,
-          "kept": false,
+          "kept": true,
           "captain": false
         },
         {
@@ -1810,7 +1810,7 @@
         "late": 0,
         "flagged": 1,
         "polo": 1,
-        "kept": 1,
+        "kept": 0,
         "captain": 0,
         "absent": 2,
         "notPlayed": 0,
@@ -1855,7 +1855,7 @@
           "late": false,
           "flagged": false,
           "polo": false,
-          "kept": true,
+          "kept": false,
           "captain": false
         },
         {
