@@ -1,7 +1,7 @@
 {
   "team": "SV Twello Zondag 2",
   "season": "2026-2027",
-  "generatedAt": "2026-12-13T11:03:00.617Z",
+  "generatedAt": "2026-12-13T11:27:31.120Z",
   "sourceFile": "2026-2027_zondag2.xlsx",
   "totals": {
     "players": 24,
@@ -20055,9 +20055,9 @@
       "name": "Jean-Paul de Haas",
       "role": "Organisatorisch staflid",
       "totals": {
-        "present": 8,
+        "present": 9,
         "partial": 0,
-        "absent": 5
+        "absent": 4
       },
       "matches": [
         {
@@ -20087,7 +20087,7 @@
               "team": "SV Twello 2"
             }
           ],
-          "status": "Afwezig"
+          "status": "Aanwezig"
         },
         {
           "id": "M377994332",
