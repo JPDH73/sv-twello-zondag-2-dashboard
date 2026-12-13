@@ -47,6 +47,7 @@ const number = (value) => {
   return Number.isFinite(parsed) ? parsed : 0;
 };
 const yes = (value) => value === true || value === 1 || ["ja", "yes", "true", "x"].includes(clean(value).toLowerCase());
+const attendedTraining = (value) => yes(value) || clean(value).toLowerCase() === "individueel";
 const dateOnly = (value) => {
   if (value instanceof Date && !Number.isNaN(value.valueOf())) return `${value.getFullYear()}-${String(value.getMonth() + 1).padStart(2, "0")}-${String(value.getDate()).padStart(2, "0")}`;
   const text = clean(value);
@@ -202,7 +203,7 @@ for (const row of trainingRows.slice(1)) {
   if (playerId) trainingByPlayerId.set(playerId, row);
   if (playerName) trainingByPlayerName.set(playerName, row);
 }
-const trainingColumns = datedTrainingColumns.filter(({ col }) => trainingRows.slice(1).some((row) => yes(row[col])));
+const trainingColumns = datedTrainingColumns.filter(({ col }) => trainingRows.slice(1).some((row) => attendedTraining(row[col])));
 // Een losse individuele training verschijnt wel in het overzicht en bij de speler,
 // maar telt niet als volledige teamtraining in de dashboardteller.
 const countedTrainingColumns = trainingColumns.filter(({ col }) => trainingRows.slice(1).filter((row) => yes(row[col])).length > 1);
@@ -242,7 +243,8 @@ const players = playerRows.map((row) => {
     }];
   }).sort((a, b) => b.date.localeCompare(a.date));
   const trainingRow = trainingRowFor(id, playerName);
-  const sessions = trainingColumns.filter(({ col }) => yes(trainingRow[col])).map(({ date }) => date);
+  const sessions = trainingColumns.filter(({ col }) => attendedTraining(trainingRow[col])).map(({ date }) => date);
+  const scoredSessions = trainingColumns.filter(({ col }) => yes(trainingRow[col])).length;
   const totals = matchRecords.reduce((sum, match) => ({
     matches: sum.matches + (["deels gespeeld", "volgespeeld"].includes(match.status.toLowerCase()) ? 1 : 0),
     goals: sum.goals + match.goals,
@@ -275,9 +277,9 @@ const players = playerRows.map((row) => {
     lateRankingEligible: !sleeperRankingConfigured || yes(field(row, ["uitslaper", "uitslapers"])),
     training: {
       rankingEligible: yes(field(row, ["beest/spook", "beest_spook", "beestspook"])) || (trainingRankingColumn >= 0 && yes(trainingRow[trainingRankingColumn])),
-      attended: sessions.length,
+      attended: scoredSessions,
       total: countedTrainingColumns.length,
-      percentage: countedTrainingColumns.length ? Math.min(100, Math.round(sessions.length / countedTrainingColumns.length * 100)) : 0,
+      percentage: countedTrainingColumns.length ? Math.min(100, Math.round(scoredSessions / countedTrainingColumns.length * 100)) : 0,
       sessions,
     },
     matchAttendance: {
@@ -332,7 +334,7 @@ const matches = [...matchesById.values()].sort((a, b) => {
 const trainings = trainingColumns.map(({ col, date }) => ({
   date,
   attendees: trainingRows.slice(1)
-    .filter((row) => yes(row[col]) && clean(row[1]))
+    .filter((row) => attendedTraining(row[col]) && clean(row[1]))
     .map((row) => clean(row[1])),
 })).sort((a, b) => b.date.localeCompare(a.date));
 const playerOfYear = playerOfYearRows
