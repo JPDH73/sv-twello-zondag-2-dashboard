@@ -1,7 +1,7 @@
 {
   "team": "SV Twello Zondag 2",
   "season": "2026-2027",
-  "generatedAt": "2026-12-13T10:56:24.262Z",
+  "generatedAt": "2026-12-13T11:03:00.617Z",
   "sourceFile": "2026-2027_zondag2.xlsx",
   "totals": {
     "players": 24,
@@ -19131,9 +19131,38 @@
       "totals": {
         "present": 5,
         "partial": 2,
-        "absent": 5
+        "absent": 6
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig"
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -20028,9 +20057,38 @@
       "totals": {
         "present": 8,
         "partial": 0,
-        "absent": 4
+        "absent": 5
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig"
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
@@ -20462,9 +20520,38 @@
       "totals": {
         "present": 12,
         "partial": 0,
-        "absent": 0
+        "absent": 1
       },
       "matches": [
+        {
+          "id": "M1742797366",
+          "date": "2026-12-06",
+          "time": "11:30",
+          "home": "Terwolde 2",
+          "away": "SV Twello 2",
+          "result": "1-2",
+          "competition": "Competitie",
+          "ownGoalsFor": 0,
+          "manOfTheMatch": "Nicky Eekhuis",
+          "goalEvents": [
+            {
+              "minute": 25,
+              "score": "0-1",
+              "team": "SV Twello 2"
+            },
+            {
+              "minute": 35,
+              "score": "1-1",
+              "team": "Terwolde 2"
+            },
+            {
+              "minute": 90,
+              "score": "1-2",
+              "team": "SV Twello 2"
+            }
+          ],
+          "status": "Afwezig"
+        },
         {
           "id": "M377994332",
           "date": "2026-11-29",
