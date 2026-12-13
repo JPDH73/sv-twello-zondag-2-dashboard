@@ -1,7 +1,7 @@
 {
   "team": "SV Twello Zondag 2",
   "season": "2026-2027",
-  "generatedAt": "2026-12-07T20:13:17.033Z",
+  "generatedAt": "2026-12-13T09:21:00.773Z",
   "sourceFile": "2026-2027_zondag2.xlsx",
   "totals": {
     "players": 24,
@@ -634,6 +634,12 @@
     }
   ],
   "trainings": [
+    {
+      "date": "2026-12-10",
+      "attendees": [
+        "Jorn Oosting"
+      ]
+    },
     {
       "date": "2026-11-19",
       "attendees": [
@@ -11553,7 +11559,8 @@
           "2026-10-29",
           "2026-11-05",
           "2026-11-10",
-          "2026-11-12"
+          "2026-11-12",
+          "2026-12-10"
         ]
       },
       "matchAttendance": {
