@@ -1,7 +1,7 @@
 {
   "team": "SV Twello Zondag 2",
   "season": "2026-2027",
-  "generatedAt": "2026-12-13T09:21:00.773Z",
+  "generatedAt": "2026-12-13T10:56:24.262Z",
   "sourceFile": "2026-2027_zondag2.xlsx",
   "totals": {
     "players": 24,
@@ -465,23 +465,23 @@
       ]
     },
     {
-      "id": "M1088968169",
-      "date": "2026-12-13",
-      "time": "10:30",
+      "id": "M1403218689",
+      "date": "2026-12-20",
+      "time": "11:30",
       "home": "SV Twello 2",
-      "away": "Sallandia 2",
-      "result": "Afgelast · nieuwe datum onbekend",
+      "away": "Voorwaarts T 5",
+      "result": "",
       "competition": "Competitie",
       "ownGoalsFor": 0,
       "manOfTheMatch": "",
       "goalEvents": []
     },
     {
-      "id": "M1403218689",
-      "date": "2026-12-20",
-      "time": "11:30",
+      "id": "M1088968169",
+      "date": "2027-01-17",
+      "time": "10:30",
       "home": "SV Twello 2",
-      "away": "Voorwaarts T 5",
+      "away": "Sallandia 2",
       "result": "",
       "competition": "Competitie",
       "ownGoalsFor": 0,
